@@ -11,6 +11,7 @@ import SubHeading from '../components/ui/SubHeading';
 import SubHeading2 from '../components/ui/SubHeading2';
 import { useRouter } from 'next/navigation';
 import { apiFetch } from '@/lib/api';
+import BannerWithText from '../components/ui/BannerWithText';
 
  function AskQuestions({Questions}: any) {
 
@@ -42,7 +43,23 @@ import { apiFetch } from '@/lib/api';
 
     return (
         <div>
-            <Banner title="Personalized Numerology Insights" alttag="Dr. J C Chaudhry personalized numerology insights" path="/allbanners/Ask-your-question-for-personalized-numerology-insights.webp" />
+            {/* <Banner title="Personalized Numerology Insights" alttag="Dr. J C Chaudhry personalized numerology insights" path="/allbanners/Ask-your-question-for-personalized-numerology-insights.webp" /> */}
+            <BannerWithText
+                title="Personalized Numerology Insights"
+                alttag="Dr. J C Chaudhry personalized numerology insights"
+                path="/allbanners/Ask-your-question-for-personalized-numerology-insights-1.webp"
+
+                heading="Got a Question"
+                subHeading="About Your Life?"
+
+                buttonText="Get Personal Guidance from"
+                buttonHighlight="Dr. J C Chaudhry"
+
+                w={1921}
+                h={636}
+                priority={true}
+                originalImage={true}
+            />
             <div className='lg:px-10 px-5 mb-10'>
                 <div className='space-y-5'>
                     <MainHeading mainHeading="Ask Your Questions" style="text-center mt-5" />
