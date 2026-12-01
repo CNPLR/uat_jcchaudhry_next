@@ -116,31 +116,31 @@ export default function BannerWithText({
           {buttonText && (
             <a
               href={buttonHref || "#"}
-              className="
-                mt-[3%]
-                flex flex-col
+              className=" mt-[3%]
+                flex
                 items-center
                 justify-center
                 rounded-2xl
                 bg-purple-800
                 text-white
-                px-[3%]
-                py-[1.2%]
-                w-[90%]
+                px-5
+                py-3
+                w-fit
                 text-[clamp(9px,1.6vw,30px)]
                 leading-tight
-                font-semibold
                 transition-colors
                 hover:bg-purple-900
               "
             >
-              <span>{buttonText}</span>
+                          <span className="flex flex-col items-center justify-center">
+                              <span>{buttonText}</span>
 
-              {buttonHighlight && (
-                <span className="text-yellow-400">
-                  {buttonHighlight}
-                </span>
-              )}
+                              {buttonHighlight && (
+                                  <span className="text-yellow-400 -pt-1">
+                                      {buttonHighlight}
+                                  </span>
+                              )}
+                          </span>
             </a>
           )}
         </div>
