@@ -61,6 +61,17 @@ export default function SliderBanner() {
         <SwiperSlide>
           <ImgLink
             style="w-full"
+            to="/ask-your-question"
+            alt="Dr. J C Chaudhry's incredible biography and journey"
+            path="/allbanners/Got-a-question-about-your-life-with-Dr-J-C-Chaudhry.webp"
+            originalImage={true}
+   
+          />
+        </SwiperSlide>
+
+        <SwiperSlide>
+          <ImgLink
+            style="w-full"
             to="/about/biography"
             alt="Dr. J C Chaudhry's incredible biography and journey"
             path="/allbanners/Dr-J-C-Chaudhrys-incredible-biography-and-journey-1920.webp"

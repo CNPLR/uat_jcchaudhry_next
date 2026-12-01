@@ -13,9 +13,10 @@ type ImgLinkProps = {
   loading?: "lazy" | "eager";
   width?: number;
   height?: number;
+  originalImage?: boolean;
 };
 
-export default function ImgLink({ to, path, path1, path2, path3, style, alt, loading = 'lazy', width, height, title }: ImgLinkProps) {
+export default function ImgLink({ to, path, path1, path2, path3, style, alt, loading = 'lazy', width, height, title, originalImage=false }: ImgLinkProps) {
     return (
         <Link href={to} target="blank">
             {path1 ?
@@ -29,6 +30,7 @@ export default function ImgLink({ to, path, path1, path2, path3, style, alt, loa
                     fetchPriority='high'
                     width={width || 1500}
                     height={ height || 500}
+                    unoptimized={originalImage}
                 />
                 :
                 <Image
@@ -39,6 +41,7 @@ export default function ImgLink({ to, path, path1, path2, path3, style, alt, loa
                     fetchPriority='high'
                     width={width || 1500}
                     height={height || 500}
+                    unoptimized={originalImage}
                 />
             }
 
