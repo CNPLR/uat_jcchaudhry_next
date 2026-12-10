@@ -147,6 +147,11 @@ export default function Footer() {
               <Para para="Personal Numerology" style="hover:underline underline-offset-8" />
             </Link>
           </div>
+          <div>
+            <Link href="https://jcnumeroapp.org" target="_blank">
+              <Para para="J C Numero App" style="hover:underline underline-offset-8" />
+            </Link>
+          </div>
         </div>
         <div className=''>
           <ImgLink
