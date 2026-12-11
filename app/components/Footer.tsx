@@ -149,7 +149,7 @@ export default function Footer() {
           </div>
           <div>
             <Link href="https://jcnumeroapp.org" target="_blank">
-              <Para para="J C Numero App" style="hover:underline underline-offset-8" />
+              <Para para="JC Numero App" style="hover:underline underline-offset-8" />
             </Link>
           </div>
         </div>
