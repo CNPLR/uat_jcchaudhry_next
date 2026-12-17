@@ -25,6 +25,7 @@ import { DynamicCard } from "../components/numerology/DynamicCard";
 import { CardSkeleton } from "../components/numerology/CardSkeleton";
 // import styles from './Numerology.module.css';
 import "../styles/dynamicData.css"
+import Slider from "../components/Slider";
 
 
 const Numerology = ({slug, pagesData}: {slug: string, pagesData: PageDataResult}) => {
@@ -164,6 +165,12 @@ const Numerology = ({slug, pagesData}: {slug: string, pagesData: PageDataResult}
                             />
                         </Suspense>
                     </div>
+                </div>
+            )}
+
+            {slug === 'top-numerologist-of-the-world' && (
+                <div className='my-10 py-5 w-[90%] mx-auto rounded-md pt-7 [&>div]:px-0'>
+                    <Slider heading="More Books by Dr. J C Chaudhry" />
                 </div>
             )}
 
