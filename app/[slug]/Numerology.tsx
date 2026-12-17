@@ -169,7 +169,7 @@ const Numerology = ({slug, pagesData}: {slug: string, pagesData: PageDataResult}
             )}
 
             {slug === 'top-numerologist-of-the-world' && (
-                <div className='my-10 py-5 w-[90%] mx-auto rounded-md pt-7 [&>div]:px-0'>
+                <div className='mb-10 pb-5 w-[90%] mx-auto rounded-md [&>div]:px-0'>
                     <Slider heading="More Books by Dr. J C Chaudhry" />
                 </div>
             )}
